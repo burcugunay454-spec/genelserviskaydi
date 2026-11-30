@@ -1,71 +1,182 @@
 # Genel Servis Kaydı
 
-> Genel Servis Kaydı, beyaz eşya (buzdolabı, çamaşır makinesi, bulaşık makinesi, fırın ve ocak), kombi ve klima için servis kaydı alan, adreste arıza tespiti, onarım ve bakım yapan bağımsız bir özel teknik servistir. Hiçbir üretici markanın yetkili servisi, bayisi veya müşteri hizmetleri hattı değildir.
+> Beyaz eşya arızası için servis kaydı açmadan önce hazırlamanız gerekenler, kaydın izlediği yol ve ziyaret günü. Bağımsız özel teknik servis.
 
-## İletişim
-- Telefon: (telefon numarası yakında eklenecek)
-- Servis kayıt formu: https://genelserviskaydi.net.tr/#kayit (mesaj WhatsApp'ta hazır açılır)
-- Çalışma: Hafta içi ve hafta sonu, randevu ile
+Genel Servis Kaydı, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
-## Hizmetler
-- Buzdolabı: Soğutma kaybı, karlanma, su sızıntısı, fan ve termostat arızaları.
-- Çamaşır Makinesi: Su boşaltmama, sıkmama, kapak kilidi, titreşim ve hata uyarıları.
-- Bulaşık Makinesi: Temiz yıkamama, su almama, kurutmama ve pompa arızaları.
-- Fırın ve Ocak: Isınmama, rezistans, termostat, fan ve ocak gözü arızaları.
-- Kombi: Sıcak su sorunu, basınç düşmesi, arıza kodları ve periyodik bakım.
-- Klima: Soğutmama, su damlatma, koku, ses ve mevsimlik bakım.
+# İyi bir servis kaydı, işin yarısıdır
 
-## Çalışma ilkeleri
-- Ücret, arıza tespitinden sonra ve işlemden önce bildirilir; onay olmadan işlem yapılmaz.
-- Değişen parça açıklanır, çıkan parça istenirse müşteriye bırakılır.
-- İstenirse yazılı servis formu düzenlenir.
-- Garanti kapsamındaki cihazlar için üreticinin yetkili servisine başvurulması önerilir.
+Beyaz eşyanız bozulduğunda doğru bilgileri baştan verirseniz teknisyen ne ile karşılaşacağını bilerek gelir. Bu sayfa kaydı nasıl açacağınızı adım adım anlatır.
 
-## Sayfalar
-- [Ana sayfa](https://genelserviskaydi.net.tr/)
-- [Hakkımızda](https://genelserviskaydi.net.tr/hakkimizda.html)
-- [İletişim](https://genelserviskaydi.net.tr/iletisim.html)
-- [Hizmet Koşulları](https://genelserviskaydi.net.tr/hizmet-kosullari.html)
-- [Gizlilik ve KVKK](https://genelserviskaydi.net.tr/gizlilik.html)
-- [Çerez Politikası](https://genelserviskaydi.net.tr/cerez-politikasi.html)
+## Örnek servis kaydı
 
-## Sık sorulan sorular
-### Servis kaydı nasıl oluşturulur?
-Telefonla arayabilir, WhatsApp'tan yazabilir ya da sayfadaki formu doldurabilirsiniz. Form mesajınızı WhatsApp'ta hazır açar, siz yalnızca gönderirsiniz.
+Cihaz
+Buzdolabı
 
-### Hangi cihazlara bakıyorsunuz?
-Buzdolabı, çamaşır makinesi, bulaşık makinesi, fırın ve ocak gibi beyaz eşyalar ile kombi ve klimalara arıza, bakım ve onarım hizmeti veriyoruz.
+Belirti
+Alt bölme ılık
 
-### Ücreti ne zaman öğrenirim?
-Arıza tespitinden sonra, işleme başlamadan önce. Onay vermezseniz işlem yapılmaz.
+Ne zamandır
+İki gün
 
-### Hafta sonu randevu veriyor musunuz?
-Evet, hafta içi ve hafta sonu randevu ile adreste servis veriyoruz.
+Denenen
+Fiş çekilip takıldı
 
-### Kişisel bilgilerim nasıl kullanılıyor?
-Paylaştığınız ad, telefon ve adres yalnızca servis kaydınız için kullanılır. Ayrıntılar Gizlilik ve KVKK sayfamızdadır.
+Uygun saat
+Öğleden sonra
 
-## Arıza rehberi
-### Buzdolabı soğutmuyor
-Kapağın tam kapandığını ve arkada hava boşluğu olduğunu kontrol edin. Düzelmezse kapağı az açın ve servis kaydı oluşturun.
+Bağımsız özel servis. Hiçbir markanın yetkili servisi değildir.
 
-### Çamaşır makinesi su boşaltmıyor
-Programı durdurun, kapağı zorlamayın. Pompa filtresi tıkanmış olabilir; emin değilseniz müdahale etmeyin.
+## Kayıttan önce hazırlayın
 
-### Bulaşık makinesi temiz yıkamıyor
-Alt filtreyi ve pervane deliklerini kontrol edin. Sorun sürüyorsa su alma veya ısıtma kaynaklı olabilir.
+Cihazınızı seçin, not almanız gereken dört bilgiyi görün. Burada seçtikleriniz hiçbir yere gönderilmez.
+Buzdolabı Çamaşır makinesi Bulaşık makinesi Fırın
 
-### Kombi basıncı düşüyor
-Basıncı kılavuzdaki değere getirin. Sık tekrar ediyorsa kaçak olabilir; teknik kontrol gerekir.
+İç lamba yanıyor mu, motor sesi duyuluyor mu?
+Üst bölme mi, alt bölme mi soğutmuyor?
+Arka duvarda buz ya da tabanda su var mı?
+Son günlerde taşındı mı, yeri değişti mi?
 
-### Klimadan su damlıyor
-Cihazı kapatıp prizden çekin. Tahliye hattı tıkanmış veya filtre kirlenmiş olabilir.
+Program hangi aşamada duruyor: su alma, yıkama, sıkma?
+Ekranda harf ya da rakam yanıp sönüyor mu?
+İçeride su kaldı mı, kapak açılıyor mu?
+Ses değişti mi: gıcırtı, vuruş, uğultu?
 
-### Fırın ısınmıyor
-Sigortayı ve ayarı kontrol edin. Rezistans veya termostat arızasında elektrikli parçalara dokunmayın.
+Su alma sesi geliyor mu?
+Program sonunda dipte su kalıyor mu?
+Tuz ve parlatıcı göstergesi yanıyor mu?
+Yalnız üst raf mı kirli, tamamı mı?
 
-## Servis süreci
-1. Kaydınızı oluşturun: Arayın, WhatsApp'tan yazın ya da formu doldurun.
-2. Randevu belirlenir: Uygun gün ve saat sizinle birlikte planlanır.
-3. Adreste tespit ve ücret: Arıza açıklanır, ücret işlemden önce söylenir.
-4. Onarım ve test: Onayınızla onarılır, çalışır halde teslim edilir.
+Alt, üst ve fanlı ısıtmadan hangisi çalışmıyor?
+Sigorta atıyor mu, atıyorsa hangi anda?
+Kapak düzgün kapanıyor mu?
+Saat ya da kilit simgesi yanıyor mu?
+
+## Hangi cihazlar için kayıt açılır?
+
+Garanti süresi bitmiş ev tipi beyaz eşyalar için kayıt alınır.
+
+### Buzdolabı
+
+Gıda bozulmadan davranmak gerekir. Kapıyı az açın, dondurucudaki ürünleri bir arada tutun ve kaydı bekletmeyin.
+Soğutmama veya aşırı dondurma
+Durmadan çalışma
+Su sızıntısı ve buzlanma
+
+### Çamaşır makinesi
+
+Makine suyla durduysa kapağı zorlamayın. Musluğu kapatıp fişi çekmek, su baskınını önlemek için yeterlidir.
+Su boşaltmama
+Sıkma ve denge sorunu
+Kapak kilidi arızası
+
+### Bulaşık makinesi
+
+Filtre temizliği pek çok şikâyeti bitirir. Temizlikten sonra sorun sürüyorsa kayıtta bunu belirtin.
+Kirli ya da mat bulaşık
+Su almama, su boşaltmama
+Altından sızma
+
+### Fırın
+
+Isıtıcı değişimi elektrik güvenliği gerektirir. Sigorta atan bir fırını tekrar çalıştırmayı denemeyin.
+Isınmama veya dengesiz pişirme
+Fan sesi ve titreşim
+Kapak ve menteşe sorunu
+
+## Kaydınızın izlediği yol
+
+Kayıt açıldıktan sonra sıradaki adımı her zaman bilirsiniz.
+
+### Bilgiler alınır
+
+Cihaz, belirti, ilçe ve size ulaşılacak numara not edilir.
+
+### Bölge ve gün teyit edilir
+
+Adresinize hizmet verilip verilmediği söylenir, uygun zaman aralığı konuşulur.
+
+### Yerinde kontrol yapılır
+
+Teknisyen cihazı inceler, arızanın nedenini size gösterir.
+
+### Tutar onaya sunulur
+
+Parça ve işçilik bildirilir; siz evet demeden işleme geçilmez.
+
+### Kayıt kapatılır
+
+Cihaz denenir, yapılan işin yazılı olduğu belge size bırakılır.
+
+## Ziyaret günü
+
+On dakikalık hazırlık, kontrolü hızlandırır.
+
+### Cihazın önünü açın
+
+Ankastre değilse öne çekilebilecek kadar boşluk bırakın. Etrafındaki eşyayı kaldırın.
+
+### Suyu ve prizi bulun
+
+Musluğun ve sigortanın yerini bilmek güvenlik için önemlidir.
+
+### Belgenizi yanınızda tutun
+
+Model etiketi, fatura ya da önceki servis formu varsa işe yarar.
+
+## Sizden neyi isteriz, neyi istemeyiz?
+
+Servis bahanesiyle yapılan dolandırıcılıklara karşı sınır nettir.
+
+### İstenen bilgiler
+
+Ad ve telefon numarası
+Servis adresi
+Cihazın türü ve belirtisi
+Uygun gün ve saat
+
+### İstenmeyen bilgiler
+
+Kart numarası ve güvenlik kodu
+Banka veya e-Devlet şifresi
+Telefonunuza gelen onay kodu
+Cihazınıza uzaktan bağlantı izni
+
+## Ücret bilgisi
+
+Fiyat listesi yerine açık bir yöntem sunuyoruz.
+
+Kayıt açmak
+Kayıt açmak sizi bir onarıma mecbur bırakmaz.
+Kontrol
+Kontrol ya da yol bedeli alınacaksa randevu öncesinde bildirilir.
+Onarım
+Toplam tutar arıza görüldükten sonra söylenir. Onayınızdan sonra yeni bir ihtiyaç çıkarsa iş durur ve yeniden sorulur.
+Belge
+Ödediğiniz tutar için belge düzenlenir.
+
+## Kayıt hakkında sorular
+
+Kaydımı sonradan değiştirebilir miyim?
+Evet. Teknisyen yola çıkmadan önce haber verirseniz gün, saat veya adres değiştirilebilir.
+
+Birden fazla cihaz için tek kayıt yeter mi?
+Yeter. Her cihazın belirtisini ayrı ayrı anlatmanız, ziyaretin doğru planlanmasını sağlar.
+
+Genel Servis Kaydı bir markanın servis sistemi mi?
+Hayır. Burası bağımsız bir özel servis sitesidir; üreticilerin kayıt sistemleriyle bağlantısı yoktur. Garantili cihazınız için üreticinin yetkili servisine başvurun.
+
+Ev sahibi değil kiracıyım, kayıt açabilir miyim?
+Açabilirsiniz. Cihaz ev sahibine aitse onarım kararını önceden kendisiyle konuşmanızı öneririz.
+
+Verdiğim bilgiler ne kadar saklanır?
+Hizmet ilişkisi ve mevzuatın gerektirdiği süre boyunca. Ayrıntı için Gizlilik ve KVKK sayfasına bakabilirsiniz.
+
+## Kaydınızı açın
+
+Hazırladığınız dört bilgiyle bize ulaşın.
+Telefon
+Numara eklenecek
+
+WhatsApp
+Numara eklenecek

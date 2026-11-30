@@ -1,22 +1,45 @@
 User-agent: *
-Disallow: /tuzak/
 Allow: /
 
-# Yapay zeka arama ve asistan botları: erişim serbest (tuzak hariç)
+# Google Ads açılış sayfası denetimi
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+# Yapay zekâ arama botları
 User-agent: GPTBot
+Allow: /
+
 User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ChatGPT-User
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
 User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: Claude-User
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
 User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
 User-agent: Applebot-Extended
-User-agent: Bingbot
+Allow: /
+
 User-agent: CCBot
-User-agent: meta-externalagent
-Disallow: /tuzak/
 Allow: /
 
 Sitemap: https://genelserviskaydi.net.tr/sitemap.xml
