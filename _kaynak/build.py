@@ -81,11 +81,11 @@ def filigran(im, ust=False):
     kw, kh = round(ikon + pad * 3 + tw), round(ikon + pad * 1.4)
     m = round(w * 0.022)
     x0, y0 = w - kw - m, (m if ust else h - kh - m)
-    d.rounded_rectangle((x0, y0, x0 + kw, y0 + kh), radius=kh // 2, fill=(163, 21, 27, 150))
+    d.rounded_rectangle((x0, y0, x0 + kw, y0 + kh), radius=kh // 2, fill=(227, 6, 19, 160))
     ix, iy = x0 + pad, y0 + (kh - ikon) // 2
     d.rounded_rectangle((ix, iy, ix + ikon, iy + ikon), radius=round(ikon * 0.28), fill=(255, 255, 255, 235))
     c = ikon / 32
-    d.line([(ix + 9 * c, iy + 16.5 * c), (ix + 14 * c, iy + 21.5 * c), (ix + 23 * c, iy + 11 * c)], fill=(163, 21, 27, 255), width=max(2, round(3.2 * c)), joint="curve")
+    d.line([(ix + 9 * c, iy + 16.5 * c), (ix + 14 * c, iy + 21.5 * c), (ix + 23 * c, iy + 11 * c)], fill=(227, 6, 19, 255), width=max(2, round(3.2 * c)), joint="curve")
     d.text((ix + ikon + pad, y0 + kh / 2), yazi, font=font, fill=(255, 255, 255, 225), anchor="lm")
     return Image.alpha_composite(im, kat).convert("RGB")
 
@@ -170,7 +170,7 @@ def bas(baslik, aciklama, yol, robots, ek=""):
 <meta name="description" content="{e(aciklama)}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#a3151b">
+<meta name="theme-color" content="#e30613">
 <meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="{e(C.FIRMA)}">
 <meta property="og:title" content="{e(baslik)}"><meta property="og:description" content="{e(aciklama)}"><meta property="og:url" content="{url}">{og_resim}
 <meta name="twitter:card" content="summary_large_image">
@@ -529,7 +529,7 @@ def main():
     yaz("llms.txt", llms())
     yaz("llms-full.txt", llms(True))
     yaz("404.html", bulunamadi())
-    yaz("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#a3151b"/>'
+    yaz("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#e30613"/>'
         '<path d="M19 6h-8a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10z" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>'
         '<path d="M12.5 16.5l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>\n')
     yaz("robots.txt", "User-agent: *\nAllow: /\n\n# Yapay zeka arama ve asistan botları: erişim serbest\n"
