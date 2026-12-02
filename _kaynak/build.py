@@ -206,7 +206,7 @@ def alt():
     unvan = f" ({e(C.UNVAN)})" if C.UNVAN else ""
     hizmet = "".join(f'<li><a href="./#hizmetler">{e(b)} servisi</a></li>' for _, b, _, _ in C.CIHAZLAR)
     return f'''<footer><div class="kap alt-izgara">
-<div><a class="logo logo-acik" href="./"><span class="logo-isaret">{ik("belge")}</span><span class="logo-ad">Genel<b>Servis Kaydı</b></span></a>
+<div><a class="logo" href="./"><span class="logo-isaret">{ik("belge")}</span><span class="logo-ad">Genel<b>Servis Kaydı</b></span></a>
 <p>Beyaz eşya, kombi ve klima için servis kaydı, adreste arıza tespiti, onarım ve bakım.</p></div>
 <div><h3>Hizmetler</h3><ul>{hizmet}</ul></div>
 <div><h3>İletişim</h3><ul class="ik-liste">{"".join(li)}</ul></div>
