@@ -20,7 +20,7 @@ GTM = ""            # örn. "GTM-XXXXXXX"
 # Google Ads (Emre Umar hesabı 124-599-6739, Kampanya 2) — dönüşümler doğrudan gtag ile
 ADS_ID = "AW-18551338607"
 ADS_ETIKET = {"arama_tiklama": "qTilCOmw4cMdEO_s-41F", "whatsapp_tiklama": "4Qj6COyw4cMdEO_s-41F", "form_gonderim": "ZRDNCO-w4cMdEO_s-41F"}
-GA4 = ""            # örn. "G-XXXXXXX" (GA4 mülkü açılınca)
+GA4 = "G-ZRNZ2ZWZ7H"  # mülk genelserviskaydi.net.tr, akış 16464246057 — örn. "G-XXXXXXX" (GA4 mülkü açılınca)
 # ------------------------------------------------------------------
 
 TITLE = "Beyaz Eşya, Kombi ve Klima Servis Kaydı | " + FIRMA
