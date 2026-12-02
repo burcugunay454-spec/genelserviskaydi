@@ -10,13 +10,17 @@ Kurallar (Google Ads "kabul edilemez iş uygulamaları" / yanıltıcı beyan):
 # ---------------- AYARLAR (yalnız burayı doldurun) ----------------
 FIRMA = "Genel Servis Kaydı"
 ALAN = "https://genelserviskaydi.net.tr"
-TEL = ""            # örn. "0532 123 45 67" — boşken site noindex ve yer tutucu numara
-WHATSAPP = ""       # boşsa TEL kullanılır
+TEL = "0 (242) 311 15 10"  # örn. "0532 123 45 67" — boşken site noindex ve yer tutucu numara
+WHATSAPP = "YOK"    # boşsa TEL kullanılır; "YOK" = WhatsApp yok (sabit hat): WA düğmeleri ve form gizlenir
 UNVAN = ""          # resmi ticari unvan (varsa; Ads doğrulaması için önerilir)
 ADRES = ""          # açık adres (varsa)
 SAAT = "Hafta içi ve hafta sonu, randevu ile"
 EPOSTA = ""
 GTM = ""            # örn. "GTM-XXXXXXX"
+# Google Ads (Emre Umar hesabı 124-599-6739, Kampanya 2) — dönüşümler doğrudan gtag ile
+ADS_ID = "AW-18551338607"
+ADS_ETIKET = {"arama_tiklama": "qTilCOmw4cMdEO_s-41F", "whatsapp_tiklama": "4Qj6COyw4cMdEO_s-41F", "form_gonderim": "ZRDNCO-w4cMdEO_s-41F"}
+GA4 = ""            # örn. "G-XXXXXXX" (GA4 mülkü açılınca)
 # ------------------------------------------------------------------
 
 TITLE = "Beyaz Eşya, Kombi ve Klima Servis Kaydı | " + FIRMA

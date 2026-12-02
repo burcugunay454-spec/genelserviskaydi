@@ -81,11 +81,11 @@ def filigran(im, ust=False):
     kw, kh = round(ikon + pad * 3 + tw), round(ikon + pad * 1.4)
     m = round(w * 0.022)
     x0, y0 = w - kw - m, (m if ust else h - kh - m)
-    d.rounded_rectangle((x0, y0, x0 + kw, y0 + kh), radius=kh // 2, fill=(12, 59, 46, 150))
+    d.rounded_rectangle((x0, y0, x0 + kw, y0 + kh), radius=kh // 2, fill=(163, 21, 27, 150))
     ix, iy = x0 + pad, y0 + (kh - ikon) // 2
-    d.rounded_rectangle((ix, iy, ix + ikon, iy + ikon), radius=round(ikon * 0.28), fill=(224, 177, 58, 235))
+    d.rounded_rectangle((ix, iy, ix + ikon, iy + ikon), radius=round(ikon * 0.28), fill=(255, 255, 255, 235))
     c = ikon / 32
-    d.line([(ix + 9 * c, iy + 16.5 * c), (ix + 14 * c, iy + 21.5 * c), (ix + 23 * c, iy + 11 * c)], fill=(12, 59, 46, 255), width=max(2, round(3.2 * c)), joint="curve")
+    d.line([(ix + 9 * c, iy + 16.5 * c), (ix + 14 * c, iy + 21.5 * c), (ix + 23 * c, iy + 11 * c)], fill=(163, 21, 27, 255), width=max(2, round(3.2 * c)), joint="curve")
     d.text((ix + ikon + pad, y0 + kh / 2), yazi, font=font, fill=(255, 255, 255, 225), anchor="lm")
     return Image.alpha_composite(im, kat).convert("RGB")
 
@@ -151,6 +151,15 @@ def bas(baslik, aciklama, yol, robots, ek=""):
                "if(/[?&](gclid|gbraid|wbraid)=/.test(location.search)){f();return}"
                "['pointerdown','keydown','touchstart','scroll'].forEach(function(e){w.addEventListener(e,f,{once:true,passive:true})});"
                "w.addEventListener('load',function(){setTimeout(f,3500)})})(window,document,'" + C.GTM + "');</script>")
+    if C.ADS_ID:
+        gtm += ("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());"
+                f"gtag('config','{C.ADS_ID}');" + "".join(f"gtag('config','{g}');" for g in [C.GA4] if g)
+                + "window.__ads=" + json.dumps({k: f"{C.ADS_ID}/{v}" for k, v in C.ADS_ETIKET.items()}) + ";"
+                "(function(w,d){var y=0;function f(){if(y)return;y=1;var j=d.createElement('script');j.async=1;"
+                f"j.src='https://www.googletagmanager.com/gtag/js?id={C.ADS_ID}';d.head.appendChild(j)}}w.__gtmY=f;"
+                "if(/[?&](gclid|gbraid|wbraid)=/.test(location.search)){f();return}"
+                "['pointerdown','keydown','touchstart','scroll'].forEach(function(e){w.addEventListener(e,f,{once:true,passive:true})});"
+                "w.addEventListener('load',function(){setTimeout(f,3500)})})(window,document);</script>")
     og_resim = f'<meta property="og:image" content="{URL}img/og-kapak-1400.webp">' if "og-kapak" in GORSEL else ""
     font = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Lexend:wght@500;600;700&display=swap"
     return f'''<!doctype html>
@@ -161,7 +170,7 @@ def bas(baslik, aciklama, yol, robots, ek=""):
 <meta name="description" content="{e(aciklama)}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#0c3b2e">
+<meta name="theme-color" content="#a3151b">
 <meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="{e(C.FIRMA)}">
 <meta property="og:title" content="{e(baslik)}"><meta property="og:description" content="{e(aciklama)}"><meta property="og:url" content="{url}">{og_resim}
 <meta name="twitter:card" content="summary_large_image">
@@ -183,14 +192,6 @@ def ust(ana=True):
 <a href="{on}#kurumsal">Kurumsal</a><a href="{on}#hizmetler">Hizmetler</a><a href="{on}#surec">Servis Kaydı</a><a href="{on}#rehber">Arıza Rehberi</a><a href="{on}#sss">SSS</a><a href="{on}#iletisim">İletişim</a>
 <a class="btn btn-ara btn-kucuk" href="{TEL_HREF}" data-olay="arama_tiklama" data-konum="menu">{ik("tel")}<span>Hemen Ara</span></a>
 </nav></div></header>'''
-
-
-TUZAK = '''<!-- BOT-TUZAK (gerçek ziyaretçi görmez; dokunan cihaz işaretlenir, dönüşüm göndermez) -->
-<div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
-<a href="tel:+900000000000" data-cf-trap="1" tabindex="-1" rel="nofollow" onclick="return __cfTrap(event)">Hemen Ara</a>
-<a href="https://wa.me/900000000000" data-cf-trap="1" tabindex="-1" rel="nofollow" onclick="return __cfTrap(event)">WhatsApp Servis</a>
-<a href="tuzak/" data-cf-trap="1" tabindex="-1" rel="nofollow" onclick="return __cfTrap(event)">Servis kaydı</a>
-</div>'''
 
 
 def alt():
@@ -218,7 +219,7 @@ Marka garantisi kapsamındaki cihazlarınız için üreticinin yetkili servisine
 
 def yapiskan():
     w = (f'<a class="btn btn-wa" href="{wa("Merhaba, servis kaydı oluşturmak istiyorum.")}" target="_blank" rel="noopener" data-olay="whatsapp_tiklama" data-konum="mobil">{ik("wa")}<span>WhatsApp</span></a>'
-         if WA_NO else f'<a class="btn btn-wa" href="#kayit">{ik("wa")}<span>WhatsApp</span></a>')
+         if WA_NO else "")
     return f'<div class="yapiskan"><a class="btn btn-ara" href="{TEL_HREF}" data-olay="arama_tiklama" data-konum="mobil">{ik("tel")}<span>Hemen Ara</span></a>{w}</div>'
 
 
@@ -226,7 +227,18 @@ def js():
     return "<script>" + open(os.path.join(KAYNAK, "site.js"), encoding="utf-8").read() + "</script>"
 
 
+FORM_METNI = ("<h2>Servis kayıt formu</h2><p>Ana sayfadaki <a href=\"./#kayit\">servis kayıt formunu</a> doldurduğunuzda mesajınız WhatsApp'ta hazır açılır; siz yalnızca gönderirsiniz.</p>"
+              if WA_NO else "")
+
+
 def form():
+    if not WA_NO:
+        return f'''<div class="kayit-form kayit-ara">
+<div class="kf-bas"><span class="kf-ikon">{ik("belge")}</span><div><h2 id="h-kayit">Servis kaydı oluşturun</h2><p>Kayıt hattımızı arayın; cihaz, arıza ve adres bilgisiyle kaydınızı hemen açalım.</p></div></div>
+<a class="kf-numara" href="{TEL_HREF}" data-olay="arama_tiklama" data-konum="kayit-numara">{e(TEL_GOSTER)}</a>
+<a class="btn btn-ara" href="{TEL_HREF}" data-olay="arama_tiklama" data-konum="kayit">{ik("tel")}<span>Hemen Ara</span></a>
+<p class="kvkk">{e(C.SAAT)}. Ücret işlemden önce bildirilir, onayınız olmadan işlem yapılmaz.</p>
+</div>'''
     secenek = "".join(f"<option>{e(b)}</option>" for _, b, _, _ in C.CIHAZLAR)
     return f'''<form class="kayit-form" id="servis-formu" data-wa="{WA_NO}" novalidate>
 <div class="kf-bas"><span class="kf-ikon">{ik("belge")}</span><div><h2 id="h-kayit">Servis kaydı oluşturun</h2><p>Mesajınız WhatsApp'ta hazır açılır.</p></div></div>
@@ -276,7 +288,7 @@ def ana_sayfa():
         f'<article class="hizmet"><div class="h-foto">{resim(g, b + " onarımı yapan teknisyen", "(max-width:640px) 92vw, (max-width:1020px) 46vw, 360px") or yer_tutucu(k, b)}'
         f'<span class="h-etiket">Servis kaydı · {i:02d}</span><span class="h-ikon">{ik(k)}</span></div>'
         f'<div class="h-ic"><h3>{e(b)} Servisi</h3><p>{e(m)}</p>'
-        + (f'<a href="{wa("Merhaba, " + b.lower() + " için servis kaydı oluşturmak istiyorum.")}" target="_blank" rel="noopener" data-olay="whatsapp_tiklama" data-konum="hizmet">Servis kaydı oluştur {ik("ok")}</a>' if WA_NO else f'<a href="#kayit">Servis kaydı oluştur {ik("ok")}</a>')
+        + (f'<a href="{wa("Merhaba, " + b.lower() + " için servis kaydı oluşturmak istiyorum.")}" target="_blank" rel="noopener" data-olay="whatsapp_tiklama" data-konum="hizmet">Servis kaydı oluştur {ik("ok")}</a>' if WA_NO else f'<a href="{TEL_HREF}" data-olay="arama_tiklama" data-konum="hizmet">Arayıp kayıt oluşturun {ik("ok")}</a>')
         + '</div></article>' for i, (k, b, m, g) in enumerate(C.CIHAZLAR, 1))
     adim = "".join(f'<li><span class="a-no">{i}</span><h3>{e(b)}</h3><p>{e(m)}</p></li>' for i, (b, m) in enumerate(C.ADIMLAR, 1))
     ilke = "".join(f'<div class="ilke">{ik(k)}<div><h3>{e(b)}</h3><p>{e(m)}</p></div></div>' for k, b, m in C.ILKELER)
@@ -291,7 +303,7 @@ def ana_sayfa():
     firma_satir.append(("Statü", "Bağımsız özel teknik servis"))
     firma = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in firma_satir)
     wa_btn = (f'<a class="btn btn-wa" href="{wa("Merhaba, servis kaydı oluşturmak istiyorum.")}" target="_blank" rel="noopener" data-olay="whatsapp_tiklama" data-konum="iletisim">{ik("wa")}<span>WhatsApp</span></a>'
-              if WA_NO else f'<a class="btn btn-wa" href="#kayit">{ik("wa")}<span>WhatsApp</span></a>')
+              if WA_NO else "")
 
     return bas(C.TITLE, C.DESC, "", robots, ek) + ust() + f'''
 <main id="ust">
@@ -357,7 +369,7 @@ def ana_sayfa():
 </div>
 </div></section>
 </main>
-''' + alt() + TUZAK + yapiskan() + js() + "\n</body></html>\n"
+''' + alt() + yapiskan() + js() + "\n</body></html>\n"
 
 
 def gizlilik():
@@ -427,7 +439,7 @@ def iletisim():
     return sayfa("iletisim.html", "İletişim", "Servis kaydı oluşturmak için telefon, WhatsApp ve form ile bize ulaşın.", f"""
 <p>Servis kaydı oluşturmak, randevu almak veya mevcut kaydınız hakkında bilgi almak için aşağıdaki kanallardan bize ulaşabilirsiniz.</p>
 <ul>{"".join(satir)}</ul>
-<h2>Servis kayıt formu</h2><p>Ana sayfadaki <a href="./#kayit">servis kayıt formunu</a> doldurduğunuzda mesajınız WhatsApp'ta hazır açılır; siz yalnızca gönderirsiniz.</p>
+{FORM_METNI}
 <h2>Bilgilendirme</h2><p>{e(C.FIRMA)} bağımsız bir özel teknik servistir; hiçbir markanın yetkili servisi veya müşteri hizmetleri hattı değildir.</p>""")
 
 
@@ -517,13 +529,11 @@ def main():
     yaz("llms.txt", llms())
     yaz("llms-full.txt", llms(True))
     yaz("404.html", bulunamadi())
-    yaz("tuzak/index.html", '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Servis kaydı</title>'
-        '<script>try{localStorage.setItem("cf_trap","1")}catch(e){}</script><p>Kayıt bulunamadı.</p>\n')
-    yaz("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0c3b2e"/>'
-        '<path d="M19 6h-8a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10z" fill="none" stroke="#e0b13a" stroke-width="2.2" stroke-linejoin="round"/>'
+    yaz("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#a3151b"/>'
+        '<path d="M19 6h-8a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10z" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>'
         '<path d="M12.5 16.5l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>\n')
-    yaz("robots.txt", "User-agent: *\nDisallow: /tuzak/\nAllow: /\n\n# Yapay zeka arama ve asistan botları: erişim serbest (tuzak hariç)\n"
-        + "".join(f"User-agent: {b}\n" for b in AI_BOTLAR) + "Disallow: /tuzak/\nAllow: /\n" + f"\nSitemap: {URL}sitemap.xml\n")
+    yaz("robots.txt", "User-agent: *\nAllow: /\n\n# Yapay zeka arama ve asistan botları: erişim serbest\n"
+        + "".join(f"User-agent: {b}\n" for b in AI_BOTLAR) + "Allow: /\n" + f"\nSitemap: {URL}sitemap.xml\n")
     yaz("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{URL}{y}</loc></url>" for y in ["", *[y for y, _ in YASAL]]) + "</urlset>\n")
     yaz("CNAME", C.ALAN.split("//")[-1].strip("/") + "\n")

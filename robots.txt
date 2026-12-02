@@ -1,8 +1,7 @@
 User-agent: *
-Disallow: /tuzak/
 Allow: /
 
-# Yapay zeka arama ve asistan botları: erişim serbest (tuzak hariç)
+# Yapay zeka arama ve asistan botları: erişim serbest
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -16,7 +15,6 @@ User-agent: Applebot-Extended
 User-agent: Bingbot
 User-agent: CCBot
 User-agent: meta-externalagent
-Disallow: /tuzak/
 Allow: /
 
 Sitemap: https://genelserviskaydi.net.tr/sitemap.xml
