@@ -11,7 +11,7 @@ Kurallar (Google Ads "kabul edilemez iş uygulamaları" / yanıltıcı beyan):
 FIRMA = "Genel Servis Kaydı"
 ALAN = "https://genelserviskaydi.net.tr"
 TEL = "0 (242) 311 15 10"  # örn. "0532 123 45 67" — boşken site noindex ve yer tutucu numara
-WHATSAPP = "YOK"    # boşsa TEL kullanılır; "YOK" = WhatsApp yok (sabit hat): WA düğmeleri ve form gizlenir
+WHATSAPP = "0554 185 57 74"  # boşsa TEL kullanılır; "YOK" = WhatsApp yok (sabit hat): WA düğmeleri ve form gizlenir
 UNVAN = ""          # resmi ticari unvan (varsa; Ads doğrulaması için önerilir)
 ADRES = ""          # açık adres (varsa)
 SAAT = "Hafta içi ve hafta sonu, randevu ile"

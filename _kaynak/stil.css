@@ -40,10 +40,10 @@ p{margin:0 0 1em}.kap{width:min(1180px,100% - 32px);margin-inline:auto}.dar{widt
 .etiket::before{content:"";position:absolute;left:0;top:50%;width:24px;height:2px;background:currentColor}
 .etiket.koyu{color:var(--yesil3)}
 /* 1 — hero + kayıt formu */
-.hero{position:relative;background:var(--yesil);color:#fff;overflow:hidden;padding:64px 0 72px}
+.hero{position:relative;background:#1b1b1e;color:#fff;overflow:hidden;padding:64px 0 72px}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 90% 10%,rgba(255,255,255,.12),transparent 70%),repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 2px,transparent 2px 22px)}
 .hero-arka{position:absolute;inset:0}.hero-arka img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
-.hero.foto .hero-arka::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(150,14,22,.94) 0,rgba(150,14,22,.72) 42%,rgba(0,0,0,.18) 100%)}
+.hero.foto .hero-arka::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,23,.94) 0,rgba(24,24,27,.76) 42%,rgba(0,0,0,.25) 100%)}
 .hero-izgara{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 .hero h1{color:#fff}.hero h1 span{color:var(--altin)}
 .hero .giris{font-size:1.1rem;color:#f7d9da;max-width:34em}
@@ -143,10 +143,13 @@ footer a{color:#f7dcdd;text-decoration:none}footer a:hover{color:var(--altin)}
 @media (max-width:1080px){.menu a{padding:8px 9px;font-size:.9rem}}
 @media (max-width:1020px){.hero-izgara{grid-template-columns:1fr;gap:34px}.kurumsal{grid-template-columns:1fr;gap:44px}.kur-gorsel{max-width:520px}.hizmetler{grid-template-columns:repeat(2,1fr)}.adimlar{grid-template-columns:repeat(2,1fr);gap:28px}.adimlar::before{display:none}.iki-kolon{grid-template-columns:1fr;gap:24px}.iki-kolon .bas{position:static}.iletisim-kutu{grid-template-columns:1fr}.alt-izgara{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){.bilgi{display:none}.menu-ac{display:block}.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:10px 16px 16px;gap:2px;box-shadow:var(--sh)}.menu.acik{display:flex}.menu a{padding:13px 12px;font-size:1rem}.menu a:not(.btn)::after{display:none}.menu .btn{margin:8px 0 0}.yapiskan{display:flex}footer .serit{padding-bottom:calc(86px + env(safe-area-inset-bottom))}}
-@media (max-width:640px){.bolum{padding:62px 0}.hero{padding:36px 0 44px}.hero.foto .hero-arka::after{background:linear-gradient(180deg,rgba(150,14,22,.88),rgba(110,10,16,.94))}.kf-izgara{grid-template-columns:1fr}.kayit-form{padding:20px}.hizmetler,.adimlar,.ilkeler{grid-template-columns:1fr}.ik-sol,.firma{padding:26px 22px}.alt-izgara{grid-template-columns:1fr}.kur-gorsel::before{inset:12px -8px -12px 12px}.kur-rozet{left:10px;right:10px;bottom:-24px;max-width:none}.hero-tel a{font-size:1.25rem}.serit{font-size:.78rem}}
+@media (max-width:640px){.bolum{padding:62px 0}.hero{padding:36px 0 44px}.hero.foto .hero-arka::after{background:linear-gradient(180deg,rgba(22,22,25,.88),rgba(16,16,18,.95))}.kf-izgara{grid-template-columns:1fr}.kayit-form{padding:20px}.hizmetler,.adimlar,.ilkeler{grid-template-columns:1fr}.ik-sol,.firma{padding:26px 22px}.alt-izgara{grid-template-columns:1fr}.kur-gorsel::before{inset:12px -8px -12px 12px}.kur-rozet{left:10px;right:10px;bottom:-24px;max-width:none}.hero-tel a{font-size:1.25rem}.serit{font-size:.78rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .kf-numara{display:block;font-family:var(--fh);font-weight:700;font-size:1.7rem;color:var(--yesil);text-decoration:none;margin:14px 0 4px}
 /* kırmızı-beyaz tema: koyu (kırmızı) zeminlerde vurgu beyaz */
 .bilgi,.hero,.bolum.yesil,.ik-sol,footer,.serit,.kur-rozet,.logo-isaret,.h-ikon{--altin:#fff;--altin2:#ffd9da;--ara-yazi:#a3151b}
 .kayit-form{--altin:#d3262e;--altin2:#a3151b;--ara-yazi:#fff}
 .menu a.btn-ara{color:#fff}
+/* hero: siyah-gri zemin, kırmızı vurgular */
+.hero{--altin:#e5383b;--altin2:#c1121f;--ara-yazi:#fff}
+.hero .hero-liste svg,.hero .ht-ikon{color:#fff}
